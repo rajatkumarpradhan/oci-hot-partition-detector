@@ -1,0 +1,35 @@
+{
+  "growth_pct_per_month": 6.0,
+  "horizon_months": 6,
+  "tables": [
+    {
+      "name": "orders",
+      "partitions": [
+        {"id": "p0", "keys": 420000, "capacity": 500000},
+        {"id": "p1", "keys": 98000, "capacity": 500000},
+        {"id": "p2", "keys": 95000, "capacity": 500000},
+        {"id": "p3", "keys": 92000, "capacity": 500000},
+        {"id": "p4", "keys": 88000, "capacity": 500000},
+        {"id": "p5", "keys": 85000, "capacity": 500000},
+        {"id": "p6", "keys": 82000, "capacity": 500000},
+        {"id": "p7", "keys": 8000, "capacity": 500000}
+      ]
+    },
+    {
+      "name": "sessions",
+      "partitions": [
+        {"id": "s0", "keys": 400000, "capacity": 500000},
+        {"id": "s1", "keys": 400000, "capacity": 500000}
+      ]
+    },
+    {
+      "name": "audit",
+      "partitions": [
+        {"id": "a0", "keys": 100000, "capacity": 1000000},
+        {"id": "a1", "keys": 100000, "capacity": 1000000},
+        {"id": "a2", "keys": 100000, "capacity": 1000000},
+        {"id": "a3", "keys": 60000, "capacity": 1000000}
+      ]
+    }
+  ]
+}
